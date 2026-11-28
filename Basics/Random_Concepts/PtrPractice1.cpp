@@ -66,6 +66,25 @@ int main()
     {
         arr3=temp;
     }
+    std::cout<<"-----------------"<<std::endl;
+    char msg[] = "Hello";
+    printf("msg val : %s\n",msg);
+    *(msg+3) = 'J';
+    printf("msg val : %s\n",msg);
+    //can't do msg = "Jello", arr can't be assigned again arr to arr copy doesn't exist
+
+    const char* msg2 = "Hello";
+    printf("msg2 val : %s\n",msg2);
+    msg2 = "Jump";
+    printf("msg2 val : %s\n",msg2);
+    //can't do *(msg+2) = 'G' , its const char* its fixed , but whole ptr can be made to point to another string
+    std::cout<<"-----------------"<<std::endl;
+
+    int arrY[] = {10,20};
+    int *arYP = arrY;
+    int (*arrYp)[2] = &arrY;
+    printf("first elem : %d , skip whole array : %d\n",*(arYP+1),*(arrYp+1));
+
 
 
 }
